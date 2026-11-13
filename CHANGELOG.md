@@ -1,5 +1,13 @@
 # MythosLoader release notes
 
+## 1.2.10
+
+- **Patch 3.4 item data.** The **Runewords** and **Recipes** tabs now read the game's 3.4.95032 tables, the
+  Ladder Season 16 update. Eternity shows its new lines: made in melee and missile weapons, +300–390% Enhanced
+  Damage, +30% Increased Attack Speed, Maximum Damage per level, Indestructible, and +5 to Revive instead of
+  charges. The source line under both tabs now says build 3.4.95032. The cube recipes themselves did not change in
+  this patch. Everything else is unchanged.
+
 ## 1.2.9
 
 - **A light theme.** MythosLoader now has the same two looks as [d2r.org](https://d2r.org): the dark gold night

@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Release-1.2-C8A45C?style=for-the-badge&labelColor=1C1715" alt="Release 1.2">
   <img src="https://img.shields.io/badge/For-Diablo%20II%3A%20Resurrected-8B1E1E?style=for-the-badge&labelColor=1C1715" alt="For Diablo II: Resurrected">
 </p>
- 
+
 <p align="center">
   <b>
     <a href="#-features">Features</a> ·
@@ -24,8 +24,8 @@
 ---
 
 > [!IMPORTANT]
-> **MythosLoader 1.2.9 is out.** [Download it from the Releases page](../../releases/latest).
-> New in 1.2.9: a **light theme**, the same two looks as [d2r.org](https://d2r.org) (the ☀ / ☾ button in the title bar, or Settings → Appearance). New in 1.2.8: see and copy a loader's **saved login** from its Launch options. New in 1.2.7: a new icon, the **Annihilus charm** of [d2r.org](https://d2r.org). New in 1.2.6: windowed games **keep the size they opened at** instead of staying maximized, and no more
+> **MythosLoader 1.2.10 is out.** [Download it from the Releases page](../../releases/latest).
+> New in 1.2.10: the game's **Patch 3.4 item data** (build 3.4.95032, Ladder Season 16) in the Runewords and Recipes tabs — Eternity's new lines. New in 1.2.9: a **light theme**, the same two looks as [d2r.org](https://d2r.org) (the ☀ / ☾ button in the title bar, or Settings → Appearance). New in 1.2.8: see and copy a loader's **saved login** from its Launch options. New in 1.2.7: a new icon, the **Annihilus charm** of [d2r.org](https://d2r.org). New in 1.2.6: windowed games **keep the size they opened at** instead of staying maximized, and no more
 > "Logged in" pop-ups. New in 1.2.5: **window layouts**, **Close all** and **Relaunch closed** after a crash,
 > **lighter game settings for alts**, a **Runewords** tab and **favourite** recipes and runewords.
 > If you already have 1.1 or newer, press **Update** in the title bar.
@@ -507,7 +507,7 @@ your PC clean.
 
 ## 🚀 Getting started
 
-1. **Download** `MythosLoader-1.2.9-win-x64.zip` from the [Releases](../../releases/latest) page.
+1. **Download** `MythosLoader-1.2.10-win-x64.zip` from the [Releases](../../releases/latest) page.
 2. **Unblock** it: right-click the zip → **Properties** → tick **Unblock** → **OK**. This stops the
    "Windows protected your PC" warning.
 3. **Unzip** it anywhere you like. There's no installer.
@@ -518,7 +518,7 @@ your PC clean.
 **Verify your download** (optional): every release lists SHA-256 checksums in `SHA256SUMS.txt`.
 
 ```powershell
-Get-FileHash .\MythosLoader-1.2.9-win-x64.zip -Algorithm SHA256
+Get-FileHash .\MythosLoader-1.2.10-win-x64.zip -Algorithm SHA256
 ```
 
 **Windows warnings.** MythosLoader is not code-signed yet, so Windows may warn about it:
@@ -666,7 +666,7 @@ Still stuck? Ask on [Discord](https://discord.com/invite/d2rmythos) and include 
 - [x] **1.0**: saved logins, add from token or Battle.net login, multi-launch, window titles, per-loader launch options, region switch, intro skip
 - [x] **1.1**: built-in updates, per-loader performance mod (lowHD) with one-click download
 - [x] **1.2**: system tray, Identify labels, focus hotkeys, groups, title keeper, D2RML import
-- [x] **1.2.4–1.2.9**: games load at once, cube Recipes and Runewords tabs, favourites, window layouts, close and
+- [x] **1.2.4–1.2.10**: games load at once, cube Recipes and Runewords tabs, favourites, window layouts, close and
   relaunch after a crash, lighter game settings for alts, the Annihilus charm icon, view a saved login, a light theme
 - [ ] Next: code-signed builds, first-run wizard, desktop shortcuts, "other clients" list
 - [ ] Later: light theme, more languages
