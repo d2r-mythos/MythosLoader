@@ -1,5 +1,17 @@
 # MythosLoader release notes
 
+## 1.2.11
+
+- **Fixed: "Data version mismatch detected" with the lowHD performance mod.** Since Patch 3.4 a loader that runs
+  with lowHD opened on the game's warning "Current data version: 95032. Detected data version: 93847": the mod
+  still named the build it was made for. MythosLoader now brings the mod's version marker up to the game's build
+  each time it starts a game, as it already did for its own intro-skip mod, so the warning no longer shows and
+  later game patches are covered too. Nothing to do on your side: update and launch.
+- This is done only for a mod that holds no game tables or texts (lowHD is pictures, sounds and layouts). A mod
+  that carries the game's tables keeps its marker, because there the warning is real: update that mod itself.
+- If your game is installed where Windows does not let MythosLoader write, the marker cannot be changed: run
+  MythosLoader as administrator once.
+
 ## 1.2.10
 
 - **Patch 3.4 item data.** The **Runewords** and **Recipes** tabs now read the game's 3.4.95032 tables, the
